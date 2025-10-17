@@ -1,0 +1,487 @@
+@media (min-width: 2400px) {
+    #vsl{
+        height: 800px;
+    }
+
+    #vsl iframe{
+        height: 800px;
+    }
+
+    #videoS4{
+        height: 700px;
+    }
+
+    #videoS4 iframe{
+        height: 700px;
+    }
+}
+
+@media(min-width: 993px) and (max-width: 1400px){
+    #conteudoHeader {
+        width: 70%;
+    }
+
+    #menu ul{
+        gap: 20px;
+    }
+}
+@media(min-width: 572px) and (max-width: 992px){
+    .container{
+        width: 80%;
+    }
+    nav{
+        display: none;
+    }
+
+    #menuMobile{
+        display: block;
+        align-items: center;
+        width: 90%;
+        position: fixed;
+        background: transparent;
+        left: 50%;
+        transform: translate(-50%);
+        top: 20px;
+        z-index: 3;
+        padding: 20px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        border:  solid 1px rgba(255, 255, 255, 0.185);
+    }
+
+    #toppMobile{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #logoMobile{
+        width: 60px;
+    }
+
+    #logoMobile img{
+        width: 100%;
+    }
+
+    #btnMenuMobile{
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    #navMobile{
+        text-align: center;
+        position: relative;
+        padding-top: 20px;
+    }      
+
+    #navMobile ul{
+        margin-top: 20px auto;
+        display: inline-block;
+    }
+
+    #navMobile ul li{
+        list-style-type: none;
+        margin-bottom: 20px;
+    }
+
+    #conteudoHeader{
+        width: 70%;
+    }
+
+    /*section 2*/
+    .section2Flex{
+        flex-direction: column;
+    }
+
+    .cardSection2{
+        width: 80%;
+        margin-bottom: 30px;
+        height: auto;
+    }
+
+     /*section 3*/
+
+    #section3{
+        padding: 50px 0;
+    }
+    #section3 p {
+        font-size: 15px;
+    }
+
+    .fabricasLogo{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cardLogo{
+        width: 110px;
+        height: 100px;
+    }
+
+    /*section4*/
+    #section4 h2{
+        font-size: 30px;
+    }
+
+    .section4Flex{
+        flex-direction: column;
+    }
+
+    #videoS4{
+        width: 100%;
+    }
+
+    #videoS4 iframe{
+        width: 100%;
+    }
+
+    .marcasS4{
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .lista i{
+        font-size: 25px;
+    }
+    .lista p{
+        font-size: 21px;
+    }
+
+    /*section 5*/
+
+    #section5{
+        text-align: center;
+    }
+    #section5 h2{
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .section5Flex{
+        flex-direction: column;
+    }
+
+    .caixaEstados{
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .cardEstados{
+        width: 25%;
+    }
+
+    #estadosBrasilContainer{
+        width: 100%;
+    }
+
+    #mapaBrasilPC{
+        display: none;
+    }
+
+    #mapaBrasilcll{
+        display: block;
+    }
+
+    #mapaBrasilcll img{
+        width: 100%;
+        margin-top: 15px;
+    }
+    .cta-button{
+        font-size: 15px;
+    }
+
+    /*section 6*/
+    #section6 h2{
+        font-size: 25px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .section6Flex{
+        flex-direction: column;
+    }
+
+    .bioTxt{
+        width: 100%;
+    }
+
+    .bioImgPC{
+        display: none;
+    }
+
+    .bioImgCll{
+        display: block;
+    }
+
+    .bioImgCll img{
+        width: 100%;
+    }
+
+    /*section 7*/
+
+    #section7 h2{
+        font-size: 25px;
+    }
+
+    #contatos{
+        font-size: 15px;
+        padding: 30px 30px 0px 30px;
+    }
+
+
+    /*footer*/
+    .footerFlex {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footerLogo, .footerLinks, .footerContato {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+    .footerLinks ul {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+}    
+
+
+@media(min-width: 350px) and (max-width: 576px){
+    nav{
+        display: none;
+    }
+
+    #menuMobile{
+        display: block;
+        align-items: center;
+        width: 90%;
+        position: fixed;
+        background: transparent;
+        left: 50%;
+        transform: translate(-50%);
+        top: 20px;
+        z-index: 3;
+        padding: 20px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        border:  solid 1px rgba(255, 255, 255, 0.185);
+    }
+
+    #toppMobile{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #logoMobile{
+        width: 60px;
+    }
+
+    #logoMobile img{
+        width: 100%;
+    }
+
+    #btnMenuMobile{
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    #navMobile{
+        text-align: center;
+        position: relative;
+        padding-top: 20px;
+    }      
+
+    #navMobile ul{
+        margin-top: 20px auto;
+        display: inline-block;
+    }
+
+    #navMobile ul li{
+        list-style-type: none;
+        margin-bottom: 20px;
+    }
+
+
+
+    header{
+        padding-top: 120px;
+        background-image: url(img/backHeaderCll.png);
+    }
+
+    #vsl{
+        height: 250px;
+    }
+    #conteudoHeader{
+        width: 90%;
+    }
+
+    #conteudoHeader{
+        gap: 15px;
+    }
+
+    #conteudoHeader h1{
+        font-size: 25px;
+        font-weight: 200;
+    }
+
+    /*section 2*/
+    .section2Flex{
+        flex-direction: column;
+    }
+
+    .cardSection2{
+        width: 80%;
+        margin-bottom: 30px;
+        height: auto;
+    }
+
+    /*section 3*/
+
+    #section3{
+        padding: 50px 0;
+    }
+    #section3 p {
+        font-size: 15px;
+    }
+
+    .fabricasLogo{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cardLogo{
+        width: 110px;
+        height: 100px;
+    }
+
+    /*section4*/
+    #section4 h2{
+        font-size: 25px;
+    }
+
+    .section4Flex{
+        flex-direction: column;
+    }
+
+    #videoS4{
+        width: 100%;
+    }
+
+    #videoS4 iframe{
+        width: 100%;
+    }
+
+    .marcasS4{
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .lista i{
+        font-size: 20px;
+    }
+    .lista p{
+        font-size: 16px;
+    }
+
+    /*section 5*/
+
+    #section5{
+        text-align: center;
+    }
+    #section5 h2{
+        font-size: 25px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .section5Flex{
+        flex-direction: column;
+    }
+
+    .caixaEstados{
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .cardEstados{
+        width: 25%;
+    }
+
+    #estadosBrasilContainer{
+        width: 100%;
+    }
+
+    #mapaBrasilPC{
+        display: none;
+    }
+
+    #mapaBrasilcll{
+        display: block;
+    }
+
+    #mapaBrasilcll img{
+        width: 100%;
+        margin-top: 15px;
+    }
+    .cta-button{
+        font-size: 15px;
+    }
+
+    /*section 6*/
+    #section6 h2{
+        font-size: 25px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .section6Flex{
+        flex-direction: column;
+    }
+
+    .bioTxt{
+        width: 100%;
+    }
+
+    .bioImgPC{
+        display: none;
+    }
+
+    .bioImgCll{
+        display: block;
+    }
+
+    .bioImgCll img{
+        width: 100%;
+    }
+
+    /*section 7*/
+
+    #section7 h2{
+        font-size: 25px;
+    }
+
+    #contatos{
+        font-size: 15px;
+        padding: 30px 30px 0px 30px;
+    }
+
+
+    /*footer*/
+    .footerFlex {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footerLogo, .footerLinks, .footerContato {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+    .footerLinks ul {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+}    
